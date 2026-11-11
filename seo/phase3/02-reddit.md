@@ -18,7 +18,7 @@
 ### Secondary (occasional)
 6. **r/CD_Collectors** — CD collectors community
 7. **r/CoolGithubProjects** — IF we ever open-source
-8. **r/DesignPorn** — if KBB-228 photo is good
+8. **r/DesignPorn** — if KBB-288 photo is good
 9. **r/InteriorDesign** — lifestyle product placement
 10. **r/GiftIdeas** — gift guide use case
 
@@ -60,7 +60,7 @@ On r/cassetteculture posts:
 - "I have a KCS-315 that I use for podcast drafts — feels like working in a 1989 radio studio, in the best way."
 
 On r/RetroAudio posts:
-- "Anyone else think the spherical/UFO form factor is the most underrated retro audio shape? I see these 'KBB-228' spherical boomboxes pop up occasionally and they look incredible in person."
+- "Anyone else think the spherical/UFO form factor is the most underrated retro audio shape? I see these 'KBB-288' spherical boomboxes pop up occasionally and they look incredible in person."
 - "The rotary dial is the most satisfying user interface ever designed. No software, no updates, just turn it."
 
 ### Posts to make (1-2 per week, non-promotional)
@@ -79,7 +79,7 @@ On r/RetroAudio posts:
 **Body:**
 ```
 Been on the hunt for a spherical/UFO-style CD boombox for a while and finally
-got my hands on a ByronStatics KBB-228. Top-loading CD, AM/FM stereo, brass
+got my hands on a ByronStatics KBB-288. Top-loading CD, AM/FM stereo, brass
 control buttons, central LCD.
 
 [Photo 1: Hero shot]
@@ -95,7 +95,7 @@ A few questions for the group:
 1. Anyone else have one of these? Curious about long-term reliability.
 2. Are there other spherical/UFO boomboxes I should know about? Looking for
    inspiration for the next addition to my collection.
-3. The brand seems pretty new (Vaughn Marketing). Has anyone had experience
+3. The brand seems pretty new (Rimming Electronics). Has anyone had experience
    with their customer support or warranty process?
 
 Happy to answer any questions about it.
@@ -184,7 +184,7 @@ most human color scheme of the 20th century.
 I work on a retro audio brand and our design team is obsessed with these
 colors. Here's how we use them in 2026:
 
-[Photo: KBB-228 spherical CD boombox in teal/cream — linkable product]
+[Photo: KBB-288 spherical CD boombox in teal/cream — linkable product]
 [Photo: AM66 vintage AM/FM radio in cream with brown strap]
 [Photo: Lifestyle shot of these products in a 70s-inspired living room]
 

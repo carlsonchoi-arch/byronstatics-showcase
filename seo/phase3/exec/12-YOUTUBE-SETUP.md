@@ -37,9 +37,9 @@
 ### Step B1: Channel art (banner)
 - Size: 2560 × 1440 px (or 1546 × 423 px for "safe area" on all devices)
 - Use Canva template "YouTube Channel Art"
-- Add: KBB-228 hero + "ByronStatics" logo + tagline
-- Or simpler: just use KBB-228 hero cropped to banner size
-- Upload: `/Users/brian/.hermes/work/byronstatics-showcase/assets/images/kbb-228/kbb-228-front-hero.jpg`
+- Add: KBB-288 hero + "ByronStatics" logo + tagline
+- Or simpler: just use KBB-288 hero cropped to banner size
+- Upload: `/Users/brian/.hermes/work/byronstatics-showcase/assets/images/kbb-288/kbb-288-front-hero.jpg`
 
 ### Step B2: Profile picture
 - Size: 800 × 800 px
@@ -51,7 +51,7 @@
 ByronStatics — far out audio from the 70s & 80s, built for 2026.
 
 5 products. All available on Walmart:
-✺ KBB-228 Spherical CD Boombox (the only one of its kind)
+✺ KBB-288 Spherical CD Boombox (the only one of its kind)
 ✺ KBB-250 Classic 80s CD Boombox
 ✺ KCS-315 Portable Cassette Player & Recorder
 ✺ PCD-220 Discman-style Portable CD Player
@@ -66,7 +66,7 @@ Subscribe for product unboxings, 70s design deep-dives, mixtape culture, and the
 
 Available on Walmart: https://www.walmart.com/seller/103033976/cp/shopall
 Blog: https://byron-statics.com/blog/
-A Vaughn Marketing Inc. brand.
+A Rimming Electronics Ltd. brand.
 
 #retroboombox #cdplayer #cassetteplayer #amfmradio #70sdecor
 ```
@@ -106,14 +106,14 @@ A Vaughn Marketing Inc. brand.
 4. Edit in CapCut
 5. Export + upload
 
-### Short #1: KBB-228 unboxing (60 sec)
+### Short #1: KBB-288 unboxing (60 sec)
 **Title (≤100 chars):**
 ```
-Spherical CD Boombox?! The KBB-228 Unboxing
+Spherical CD Boombox?! The KBB-288 Unboxing
 ```
 **Description:**
 ```
-The ByronStatics KBB-228 is the only spherical CD boombox on the market.
+The ByronStatics KBB-288 is the only spherical CD boombox on the market.
 $24.99 on Walmart: https://www.walmart.com/seller/103033976/cp/shopall
 
 #retroboombox #sphericalcdplayer #70sdecor #cdplayer #byronstatics
@@ -135,7 +135,7 @@ $24.99 on Walmart: https://www.walmart.com/seller/103033976/cp/shopall
 ### Upload as Short
 - Click "Create" (top right) → "Upload video"
 - Select your MP4
-- Title: "Spherical CD Boombox?! The KBB-228 Unboxing"
+- Title: "Spherical CD Boombox?! The KBB-288 Unboxing"
 - Description: (paste above)
 - Thumbnail: let YouTube auto-generate (or upload custom)
 - Audience: "No, it's not made for kids"

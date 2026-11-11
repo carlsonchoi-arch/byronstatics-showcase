@@ -34,7 +34,7 @@
 ### WEEK 1-2 (2-3 hours)
 - [ ] Submit to 10 directories from `06-free-web-directories.md`
 - [ ] Send first 3 guest post pitches
-- [ ] Film YouTube Short #1 (KBB-228 unboxing)
+- [ ] Film YouTube Short #1 (KBB-288 unboxing)
 
 ### WEEK 2-3 (3-4 hours)
 - [ ] Continue Reddit karma building

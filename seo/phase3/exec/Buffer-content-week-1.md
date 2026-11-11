@@ -12,7 +12,7 @@
 
 **Daily volume:** 4-5 posts (Buffer Free = 10 posts queued, 1 channel)
 **Week total:** 30 posts
-**Strategy:** KCS-315 flagship (45%), AM66 (20%), PCD-220 (15%), KBB-250 (10%), KBB-228 (5%), brand/misc (5%)
+**Strategy:** KCS-315 flagship (45%), AM66 (20%), PCD-220 (15%), KBB-250 (10%), KBB-288 (5%), brand/misc (5%)
 
 ---
 
@@ -24,7 +24,7 @@
 | M2 | 12:00 PM | kcs-315-open-cassette-deck.jpg | `Side A is loaded. ✺ The ByronStatics KCS-315 plays your old mix tapes AND records new ones. Cassettes never went away. byron-statics.com` |
 | M3 | 3:00 PM | kcs-315-front-hero-view.jpg | `Far out audio from the 70s & 80s, built for 2026. ByronStatics KCS-315 — portable, lightweight, and the only cassette recorder with Voice Activated System. $20.99 on Walmart. byron-statics.com` |
 | M4 | 6:00 PM | am66-cream-front-3q-dial.jpg | `Spin the dial. ✺ ByronStatics AM/FM radio. The cream one. Available on Walmart. byron-statics.com` |
-| M5 | 9:00 PM | kbb-228-front-control-panel-hero.jpg | `Built like a 70s spaceship. ByronStatics KBB-228 spherical boombox. The design icon. byron-statics.com` |
+| M5 | 9:00 PM | kbb-288-front-control-panel-hero.jpg | `Built like a 70s spaceship. ByronStatics KBB-288 spherical boombox. The design icon. byron-statics.com` |
 
 ---
 
@@ -59,7 +59,7 @@
 | Th2 | 12:00 PM | kcs-315-open-cassette-deck.jpg | `Fun fact: Cassette tape sales hit a 20-year high in 2024. We saw it coming. byron-statics.com` |
 | Th3 | 3:00 PM | am66-cream-front-3q-dial.jpg | `AM, FM, and a side of nostalgia. ByronStatics AM66. byron-statics.com` |
 | Th4 | 6:00 PM | kbb-250-open-cd-lid-front.jpg | `The boombox, reimagined. ByronStatics KBB-250 — open the lid, drop the CD, fill the room. byron-statics.com` |
-| Th5 | 9:00 PM | kbb-228-front-hero.jpg | `One more time for the spherical. ✺ ByronStatics KBB-228. byron-statics.com` |
+| Th5 | 9:00 PM | kbb-288-front-hero.jpg | `One more time for the spherical. ✺ ByronStatics KBB-288. byron-statics.com` |
 
 ---
 
@@ -81,7 +81,7 @@
 |---|---|---|---|
 | Sa1 | 9:00 AM | kcs-315-product-with-earbuds-and-cable.jpg | `Saturday morning, slow coffee, cassette playing. ByronStatics KCS-315. byron-statics.com` |
 | Sa2 | 2:00 PM | am66-cream-front-3q-dial.jpg | `Dialed in. ✺ ByronStatics AM66 FM/AM radio. byron-statics.com` |
-| Sa3 | 7:00 PM | kbb-228-front-control-panel-hero.jpg | `Saturday night, room-filling sound. ByronStatics KBB-228. byron-statics.com` |
+| Sa3 | 7:00 PM | kbb-288-front-control-panel-hero.jpg | `Saturday night, room-filling sound. ByronStatics KBB-288. byron-statics.com` |
 
 ---
 
@@ -103,7 +103,7 @@
 | AM66 | 5 | 17% |
 | KBB-250 | 5 | 17% |
 | PCD-220 | 4 | 13% |
-| KBB-228 (design icon) | 2 | 7% |
+| KBB-288 (design icon) | 2 | 7% |
 | Total | 30 | 100% |
 
 ---
@@ -154,9 +154,9 @@
   - kbb-250-front-hero-shot-powered-on.jpg          ← F4
   - kbb-250-front-top-three-quarter.jpg             ← Su3
 
-/Users/brian/.hermes/work/byronstatics-showcase/assets/images/kbb-228/
-  - kbb-228-front-hero.jpg                          ← M5, Th5
-  - kbb-228-front-control-panel-hero.jpg            ← Sa3
+/Users/brian/.hermes/work/byronstatics-showcase/assets/images/kbb-288/
+  - kbb-288-front-hero.jpg                          ← M5, Th5
+  - kbb-288-front-control-panel-hero.jpg            ← Sa3
 
 /Users/brian/.hermes/work/byronstatics-showcase/assets/images/am66/
   - am66-cream-front-3q-dial.jpg                    ← M4, Th3, Sa2

@@ -79,7 +79,7 @@
 ## Outreach email template
 
 ```
-Subject: Free KBB-228 spherical CD boombox for [Channel Name]
+Subject: Free KBB-288 spherical CD boombox for [Channel Name]
 
 Hi [First Name],
 
@@ -87,7 +87,7 @@ Long-time subscriber. Your review of [specific video] was excellent —
 especially the part about [specific detail].
 
 I work with ByronStatics, a small retro audio brand. Our flagship
-is the KBB-228 spherical CD boombox — shaped like a UFO, top-loading
+is the KBB-288 spherical CD boombox — shaped like a UFO, top-loading
 CD, AM/FM stereo, brass control buttons. It's the only spherical
 CD boombox on the market.
 

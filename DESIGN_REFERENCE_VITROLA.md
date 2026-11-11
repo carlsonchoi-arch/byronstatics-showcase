@@ -92,7 +92,7 @@ colors: {
 ### P1 — Hero (index.html L37-49)
 - [x] Replace `bg-stone-50` body → `bg-cream`
 - [x] Replace `hero-bg` (grey gradient) → **walnut wood pattern**: `bg-walnut-deep` with subtle linear gradient + SVG noise overlay
-- [x] Add **2-column layout**: text LEFT (40%), hero product image RIGHT (60%) — use KBB-228 球形 boombox hero shot
+- [x] Add **2-column layout**: text LEFT (40%), hero product image RIGHT (60%) — use KBB-288 球形 boombox hero shot
 - [x] Add **Roman numeral eyebrow**: `I. ✦ EST. MMXXVI ✦ THE COLLECTION`
 - [x] Add **filigree divider** below h1
 - [x] Change CTA text to `EXPLORE THE COLLECTION` (Cinzel, brass pill)
@@ -127,7 +127,7 @@ colors: {
 - [x] Add **double brass line** divider before copyright
 - [x] Footer tagline: `CRAFTED WITH HERITAGE • KELL PRODUCE LIMITED` (or generic "Crafted with Heritage" if client-facing)
 
-### P3 — Product Pages (kbb-228.html, etc.)
+### P3 — Product Pages (kbb-288.html, etc.)
 - [x] Same color/typography overhaul
 - [x] Add **specs table** styled as engraved plaque (brass border, Cinzel labels)
 - [x] Add **"Pair With" / "From the Collection"** cross-sell at bottom
@@ -163,7 +163,7 @@ colors: {
 
 ## 9. Reference Imagery (find later)
 
-For hero product image, the spherical KBB-228 is the iconic piece — use `assets/images/kbb-228/kbb-228-front-cd-lid-open.jpg` as the hero (most photogenic).
+For hero product image, the spherical KBB-288 is the iconic piece — use `assets/images/kbb-288/kbb-288-front-cd-lid-open.jpg` as the hero (most photogenic).
 
 Vitrola reference sites to scout for cross-check:
 - victrola.com (Wayback Machine 2023)

@@ -12,7 +12,7 @@
 - Display name: **ByronStatics**
 - Username: @byronstatics
 - Profile photo: ByronStatics logo (Pacifico wordmark, cream color on teal)
-- Bio: "Far out audio from the 70s & 80s. Spherical boomboxes, portable CD players, cassette recorders, and vintage radios. A Vaughn Marketing Inc. brand."
+- Bio: "Far out audio from the 70s & 80s. Spherical boomboxes, portable CD players, cassette recorders, and vintage radios. A Rimming Electronics Ltd. brand."
 - Website: https://byron-statics.com/
 - Location: California, USA
 
@@ -32,8 +32,8 @@
 
 ### Brand boards (5 — all about our products)
 1. **ByronStatics Collection** — all 5 products
-2. **KBB-228 Spherical Boombox** — KBB-228 lifestyle shots
-3. **Retro Boombox Vibes** — KBB-228 + KBB-250 mixed
+2. **KBB-288 Spherical Boombox** — KBB-288 lifestyle shots
+3. **Retro Boombox Vibes** — KBB-288 + KBB-250 mixed
 4. **Portable Cassette Players** — KCS-315
 5. **Vintage AM/FM Radios** — AM66
 
@@ -42,7 +42,7 @@
 7. **Retro Living Room Ideas** — products in context
 8. **Gift Ideas for Music Lovers** — commercial intent
 9. **Bedroom Audio Setup** — AM66 + PCD-220 use cases
-10. **Office Desk Setup** — KBB-228, PCD-220
+10. **Office Desk Setup** — KBB-288, PCD-220
 11. **Summer Outdoor Audio** — KBB-250 portable use cases
 12. **80s Music & Culture** — heritage/culture content
 
@@ -54,13 +54,13 @@
 
 For each of 5 products, create 2 pins:
 
-#### KBB-228 pins
+#### KBB-288 pins
 1. **"Spherical UFO-style CD boombox"** — Hero shot on cream background
-   - Link: https://byron-statics.com/products/kbb-228.html
-   - Description: "The only spherical CD boombox on the market. UFO-inspired design meets modern CD + AM/FM sound. The KBB-228 is the icon of the retro audio revival. #retroboombox #70sdecor #cdplayer"
-2. **"Living room centerpiece"** — KBB-228 styled on a side table
+   - Link: https://byron-statics.com/products/kbb-288.html
+   - Description: "The only spherical CD boombox on the market. UFO-inspired design meets modern CD + AM/FM sound. The KBB-288 is the icon of the retro audio revival. #retroboombox #70sdecor #cdplayer"
+2. **"Living room centerpiece"** — KBB-288 styled on a side table
    - Link: https://byron-statics.com/blog/70s-audio-revival.html
-   - Description: "Make your living room a conversation starter. The KBB-228's spherical form factor is sculpture and sound system in one."
+   - Description: "Make your living room a conversation starter. The KBB-288's spherical form factor is sculpture and sound system in one."
 
 #### KBB-250 pins
 3. **"Classic 80s boombox"** — Hero shot, powered on
@@ -84,18 +84,18 @@ For each of 5 products, create 2 pins:
 
 ### Lifestyle pins (10 — link to blog posts)
 
-11. **"70s palette is back"** — color swatches + KBB-228
+11. **"70s palette is back"** — color swatches + KBB-288
     - Link: https://byron-statics.com/blog/70s-audio-revival.html
-12. **"Spherical speakers > rectangles"** — KBB-228 in minimalist room
+12. **"Spherical speakers > rectangles"** — KBB-288 in minimalist room
 13. **"The album is back"** — vinyl/CD collection with PCD-220
     - Link: https://byron-statics.com/blog/portable-cd-players-comeback.html
-14. **"Digital detox essentials"** — KBB-228 + PCD-220 flat lay
+14. **"Digital detox essentials"** — KBB-288 + PCD-220 flat lay
 15. **"Gift guide: music lover"** — 5 products gift wrapped
     - Link: https://byron-statics.com/blog/gift-guide-retro-audio.html
 16. **"Why cassettes outsold CDs in 2026"** — KCS-315 + tape stack
     - Link: https://byron-statics.com/blog/70s-audio-revival.html
-17. **"KBB-228 vs KBB-250"** — side-by-side comparison graphic
-    - Link: https://byron-statics.com/blog/kbb-228-vs-kbb-250.html
+17. **"KBB-288 vs KBB-250"** — side-by-side comparison graphic
+    - Link: https://byron-statics.com/blog/kbb-288-vs-kbb-250.html
 18. **"Mixtape revival"** — KCS-315 + handwritten playlist
 19. **"Wedding gift idea"** — KBB-250 with bow
 20. **"Father's Day gift"** — AM66 in gift box
@@ -129,7 +129,7 @@ For each of 5 products, create 2 pins:
 ## Posting schedule
 
 ### Week 1-4 (launch): 5 pins per day
-- Mon: KBB-228 lifestyle + product pin
+- Mon: KBB-288 lifestyle + product pin
 - Tue: KBB-250 lifestyle + product pin
 - Wed: KCS-315 lifestyle + product pin
 - Thu: PCD-220 lifestyle + product pin

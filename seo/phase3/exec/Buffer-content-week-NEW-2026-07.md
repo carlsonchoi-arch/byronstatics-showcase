@@ -156,7 +156,7 @@
 |---|---|---|---|---|---|
 | #1 | 06:00 | KCS-315 | 🟡 | `(from lifestyle asset)` | <sub>Far out audio from the 70s & 80s, built for 2026. ByronStatics KCS-315 — portabl...</sub> |
 | #2 | 12:00 | KCS-315 | 🟡 | `(from lifestyle asset)` | <sub>Built-in mic + Voice Activated System. Record lectures, meetings, podcast drafts...</sub> |
-| #3 | 15:00 | KBB-228 | 🟡 | `(from lifestyle asset)` | <sub>The UFO boombox. ByronStatics KBB-228 — disc-shape, design icon, Bluetooth + CD ...</sub> |
+| #3 | 15:00 | KBB-288 | 🟡 | `(from lifestyle asset)` | <sub>The UFO boombox. ByronStatics KBB-288 — disc-shape, design icon, Bluetooth + CD ...</sub> |
 | #4 | 18:00 | AM66 | 🟡 | `(from lifestyle asset)` | <sub>Spin the dial. ✺ ByronStatics AM/FM radio. The cream one. Available on Walmart. ...</sub> |
 
 ---
@@ -197,7 +197,7 @@ Buffer Free tier 限制 10 條 queued posts，**每條要有圖先 publish 到**
 | M2 | KCS-315 | Open cassette deck closeup | `~/.hermes/work/byronstatics-showcase/assets/images/kcs-315/kcs-315-with-cassette-open.jpg` |
 | M3 | KCS-315 | Road Trip Dashboard | `KCS-315 + cassettes lifestyle` (need gen) |
 | M4 | AM66 | Studio Shelf (cream AM66) | `~/.hermes/work/byronstatics-showcase/assets/images/am66/am66-ref-cream-front-3q-dial.jpg` |
-| M5 | KBB-228 | Shelf aesthetic (golden hour) | `~/.hermes/work/byronstatics-showcase/assets/images/kbb-228/kbb-228-ref-hero.jpg` |
+| M5 | KBB-288 | Shelf aesthetic (golden hour) | `~/.hermes/work/byronstatics-showcase/assets/images/kbb-288/kbb-288-ref-hero.jpg` |
 | T1 | KCS-315 | Outdoor Picnic | (need gen) |
 | T2 | AM66 | Breakfast counter | (need gen) |
 | T3 | PCD-220 | Modern desk | (need gen) |

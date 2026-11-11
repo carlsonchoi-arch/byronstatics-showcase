@@ -120,7 +120,7 @@ was excellent — especially the bit about [specific detail].
 
 I work with ByronStatics, a small audio brand that designs retro
 boomboxes, CD players, and AM/FM radios inspired by 70s/80s form
-factors. Our most recent product, the KBB-228 spherical CD boombox,
+factors. Our most recent product, the KBB-288 spherical CD boombox,
 is shaped like a UFO — and it's the most distinctive audio product
 I've seen in years.
 
@@ -149,7 +149,7 @@ Brian
 
 ### Template C: The sample + review (for niche audio blogs)
 
-**Subject:** "Free KBB-228 spherical CD boombox for review"
+**Subject:** "Free KBB-288 spherical CD boombox for review"
 
 **Body:**
 ```
@@ -159,14 +159,14 @@ I'm a long-time reader of [Site Name]. Your review of the [similar
 product they reviewed] was the best I've read on the subject.
 
 I'm the marketing lead at ByronStatics, a retro audio brand with
-5 products on Walmart. Our flagship is the KBB-228 spherical CD
+5 products on Walmart. Our flagship is the KBB-288 spherical CD
 boombox — shaped like a UFO, top-loading CD, AM/FM stereo, brass
 control buttons, central LCD. It's the only spherical CD boombox
 on the market.
 
-I'd love to send you a free KBB-228 to review. No strings attached —
+I'd love to send you a free KBB-288 to review. No strings attached —
 if you don't like it, we'd still love to hear your honest feedback.
-If you do, a backlink to https://byron-statics.com/products/kbb-228.html
+If you do, a backlink to https://byron-statics.com/products/kbb-288.html
 in the review would be amazing.
 
 If you're interested, just reply with your shipping address and
@@ -186,14 +186,14 @@ info@thelivingenrichment.com
 
 ### Template D: The "list post" angle (for roundup-style sites)
 
-**Subject:** "ByronStatics KBB-228 for your 'best retro audio gifts' list"
+**Subject:** "ByronStatics KBB-288 for your 'best retro audio gifts' list"
 
 **Body:**
 ```
 Hi [First Name],
 
 Saw your recent "Best Gifts for Music Lovers 2026" list — great
-selection. Thought you might be interested in the KBB-228 spherical
+selection. Thought you might be interested in the KBB-288 spherical
 CD boombox for any future gift guides.
 
 Quick stats:

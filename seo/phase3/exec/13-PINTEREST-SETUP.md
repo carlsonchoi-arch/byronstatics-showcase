@@ -27,7 +27,7 @@
 ### Step A3: Bio
 **Copy-paste:**
 ```
-Far out audio from the 70s & 80s, built for 2026. Spherical boomboxes, portable CD players, cassette recorders, vintage AM/FM radios. A Vaughn Marketing Inc. brand.
+Far out audio from the 70s & 80s, built for 2026. Spherical boomboxes, portable CD players, cassette recorders, vintage AM/FM radios. A Rimming Electronics Ltd. brand.
 ```
 
 ---
@@ -75,14 +75,14 @@ From your profile, click "+ Create board" for each:
 ### Board 1: ByronStatics Collection
 - Name: **ByronStatics Collection**
 - Description: All 5 retro audio products from ByronStatics. Spherical CD boomboxes, classic 80s boomboxes, portable cassette players, portable CD players, and vintage AM/FM radios.
-- Cover image: KBB-228 hero
+- Cover image: KBB-288 hero
 - Category: "Products"
 - Secret: No
 
-### Board 2: KBB-228 Spherical Boombox
-- Name: **KBB-228 Spherical CD Boombox**
-- Description: The KBB-228 is the only spherical CD boombox on the market. UFO-inspired design. Top-loading CD. AM/FM stereo. $24.99 on Walmart.
-- Cover: KBB-228 hero
+### Board 2: KBB-288 Spherical Boombox
+- Name: **KBB-288 Spherical CD Boombox**
+- Description: The KBB-288 is the only spherical CD boombox on the market. UFO-inspired design. Top-loading CD. AM/FM stereo. $24.99 on Walmart.
+- Cover: KBB-288 hero
 - Category: "Products"
 - Secret: No
 
@@ -156,15 +156,15 @@ For each pin, use Canva to create (1000 × 1500 px):
 - 60% product photo or lifestyle image
 - 40% text overlay with title in retro font (Bagel Fat One)
 
-### Pin 1: KBB-228 hero
-**Image:** KBB-228 + text "SPHERICAL CD BOOMBOX"
-**Link:** https://byron-statics.com/products/kbb-228.html
+### Pin 1: KBB-288 hero
+**Image:** KBB-288 + text "SPHERICAL CD BOOMBOX"
+**Link:** https://byron-statics.com/products/kbb-288.html
 **Description:** "The only spherical CD boombox on the market. UFO-inspired design meets modern CD + AM/FM stereo. $24.99 on Walmart. #retroboombox #sphericalcdplayer #70sdecor"
 
-### Pin 2: KBB-228 lifestyle
-**Image:** KBB-228 in 70s living room (source from Unsplash or Pinterest)
+### Pin 2: KBB-288 lifestyle
+**Image:** KBB-288 in 70s living room (source from Unsplash or Pinterest)
 **Link:** https://byron-statics.com/blog/70s-audio-revival.html
-**Description:** "Make your living room a conversation starter. The KBB-228 spherical CD boombox is sculpture and sound system in one. #70slivingroom #retroaudio #vintageboombox"
+**Description:** "Make your living room a conversation starter. The KBB-288 spherical CD boombox is sculpture and sound system in one. #70slivingroom #retroaudio #vintageboombox"
 
 ### Pin 3: KBB-250 hero
 **Image:** KBB-250 + "CLASSIC 80s BOOMBOX"
@@ -207,7 +207,7 @@ For each pin, use Canva to create (1000 × 1500 px):
 **Description:** "Wake up to AM news, FM music, or local talk. The AM66 is the perfect bedside radio — simple controls, beautiful design, no notifications. #bedsideessentials #vintagestyle #nightstand"
 
 ### Pin 11: 70s color palette
-**Image:** Color swatches + KBB-228
+**Image:** Color swatches + KBB-288
 **Link:** https://byron-statics.com/blog/70s-audio-revival.html
 **Description:** "The 70s color palette is back. Burnt orange, mustard yellow, teal, cream. Here's how to bring it home. #70spalette #colorpalette #interiordesign"
 
@@ -222,8 +222,8 @@ For each pin, use Canva to create (1000 × 1500 px):
 
 For each pin, when you upload:
 - Select the board(s) to save to
-- Pin 1 (KBB-228 hero) → save to "ByronStatics Collection" + "KBB-228 Spherical Boombox" + "Retro Boombox Vibes"
-- Pin 2 (KBB-228 lifestyle) → save to "ByronStatics Collection" + "Retro Living Room Ideas" + "70s Decor & Aesthetic"
+- Pin 1 (KBB-288 hero) → save to "ByronStatics Collection" + "KBB-288 Spherical Boombox" + "Retro Boombox Vibes"
+- Pin 2 (KBB-288 lifestyle) → save to "ByronStatics Collection" + "Retro Living Room Ideas" + "70s Decor & Aesthetic"
 - (etc., distribute each pin across 2-3 boards)
 
 ---

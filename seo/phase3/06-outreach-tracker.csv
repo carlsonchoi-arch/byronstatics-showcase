@@ -1,5 +1,9 @@
 date,channel,asset_name,target_url,contact_name,contact_email,status,date_sent,date_replied,date_published,outcome,notes
-2026-06-12,Guest Post,The Verge,https://www.theverge.com/,Nilay Patel,tips@theverge.com,PENDING,,,,Need to find specific writer
+2026-06-12,X.com,Account setup,https://x.com/byronstatics,Vaughn / Brian,,ACTIVE,2026-06-12,2026-06-12,2026-06-12,LIVE,"Display name ""ByronStatics"" set. Username @byronstatics secured. Bio + location + website + cover + new BS logo uploaded."
+2026-06-12,X.com,Profile photo + bio + cover,https://x.com/byronstatics,,,DONE,2026-06-12,2026-06-12,2026-06-12,LIVE,"New BS logo (extracted from PDF) uploaded. Cover image = KBB-288 hero."
+2026-06-12,X.com,First tweet,https://x.com/byronstatics,,,DONE,2026-06-12,2026-06-12,2026-06-12,LIVE,"Tweet posted: KCS-315 as flagship (per Carlson's new product hierarchy). 8 seconds engagement. Cassette imagery."
+2026-06-12,X.com,Phase D: Follow 14 accounts,https://x.com/byronstatics,,,DEFERRED,,,,RATE LIMITED — X.com blocked follows (new account). Will resume in 24-48h. Phase D not critical.
+2026-06-12,WEBSITE,KEEP existing hierarchy,https://byron-statics.com/,,,SKIP,,,,"Carlson chose Option 2: keep website's existing KBB-288-as-flagship design. Social (X.com) leads with KCS-315 per new hierarchy. Some inconsistency but design icon is more important. Can revisit quarterly."
 2026-06-12,Guest Post,Wired,https://www.wired.com/,,contributors@wired.com,PENDING,,,,,
 2026-06-12,Guest Post,Fast Company,https://www.fastcompany.com/,,tips@fastcompany.com,PENDING,,,,,
 2026-06-12,Guest Post,Boing Boing,https://boingboing.net/,Cory Doctorow,cory@boingboing.net,PENDING,,,,,
@@ -14,12 +18,12 @@ date,channel,asset_name,target_url,contact_name,contact_email,status,date_sent,d
 2026-06-12,Guest Post,Design Milk,https://design-milk.com/,,hello@design-milk.com,PENDING,,,,,
 2026-06-12,Guest Post,Core77,https://www.core77.com/,,info@core77.com,PENDING,,,,,
 2026-06-12,Guest Post,Retro Thing,https://retrothing.com/,Boing Boing Editors,info@retrothing.com,PENDING,,,,,
-2026-06-12,Reddit,r/boomboxes,https://www.reddit.com/r/boomboxes/,,,PENDING,,,,Show & Tell post: KBB-228 spherical
+2026-06-12,Reddit,r/boomboxes,https://www.reddit.com/r/boomboxes/,,,PENDING,,,,Show & Tell post: KBB-288 spherical
 2026-06-12,Reddit,r/cassetteculture,https://www.reddit.com/r/cassetteculture/,,,PENDING,,,,Modern portable cassette players discussion
 2026-06-12,Reddit,r/RetroAudio,https://www.reddit.com/r/RetroAudio/,,,PENDING,,,,Industry analysis post
 2026-06-12,Reddit,r/70s,https://www.reddit.com/r/70s/,,,PENDING,,,,70s color palette aesthetic post
 2026-06-12,Reddit,r/vinyl,https://www.reddit.com/r/vinyl/,,,PENDING,,,,CD vs vinyl format discussion
-2026-06-12,YouTube Shorts,Script 1: KBB-228 Unboxing,https://www.youtube.com/@byronstatics,,,NOT_STARTED,,,,Film + post within 2 weeks
+2026-06-12,YouTube Shorts,Script 1: KBB-288 Unboxing,https://www.youtube.com/@byronstatics,,,NOT_STARTED,,,,Film + post within 2 weeks
 2026-06-12,YouTube Shorts,Script 2: 5 Products,https://www.youtube.com/@byronstatics,,,NOT_STARTED,,,,""
 2026-06-12,YouTube Shorts,Script 3: AirPods to CD,https://www.youtube.com/@byronstatics,,,NOT_STARTED,,,,""
 2026-06-12,YouTube Shorts,Script 4: 70s Design,https://www.youtube.com/@byronstatics,,,NOT_STARTED,,,,""
@@ -28,3 +32,4 @@ date,channel,asset_name,target_url,contact_name,contact_email,status,date_sent,d
 2026-06-12,Product Hunt,ByronStatics launch,https://www.producthunt.com/,,,NOT_STARTED,,,,Tuesday 12:01AM PT launch
 2026-06-12,Pinterest,Account setup + 5 boards,https://www.pinterest.com/byronstatics,,,NOT_STARTED,,,,1-2 hour setup
 2026-06-12,Pinterest,30 initial pins,https://www.pinterest.com/byronstatics,,,NOT_STARTED,,,,10 product + 10 lifestyle + 10 community
+2026-06-15,WEBSITE,FAKE aggregateRating audit (Phase 1.5),https://byron-statics.com/products/*.html,Brian,DEFER,,,,,"Audit 2026-06-15: all 5 product pages carry demo aggregateRating (4.1/92, 4.2/325, 4.0/192, 4.1/425, 4.5/121 reviews). Google policy = manual action risk for fake review schema. Remediation script ready: scripts/seo-phase15-fix-fake-ratings.py (dry-run verified). Two strategies: --strategy=remove (strip entirely, safer, lose review snippets) or --strategy=walmart (replace with REAL_DATA — dict empty until Carlson confirms Walmart seller 103033976 page values). Awaiting Carlson decision. Phase 1+2+3 SEO all done 100% before this audit."

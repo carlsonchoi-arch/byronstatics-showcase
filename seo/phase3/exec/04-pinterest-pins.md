@@ -6,15 +6,15 @@
 
 ## PRODUCT PINS (10)
 
-### Pin 1: KBB-228 Hero
-**Image:** kbb-228-front-hero.jpg with "SPHERICAL CD BOOMBOX" text overlay
-**Link:** https://byron-statics.com/products/kbb-228.html
-**Description:** The only spherical CD boombox on the market. UFO-inspired design meets modern CD + AM/FM stereo. The KBB-228 by ByronStatics is the icon of the 2026 retro audio revival. Free shipping on Walmart orders over $35. #retroboombox #sphericalcdplayer #70sdecor
+### Pin 1: KBB-288 Hero
+**Image:** kbb-288-front-hero.jpg with "SPHERICAL CD BOOMBOX" text overlay
+**Link:** https://byron-statics.com/products/kbb-288.html
+**Description:** The only spherical CD boombox on the market. UFO-inspired design meets modern CD + AM/FM stereo. The KBB-288 by ByronStatics is the icon of the 2026 retro audio revival. Free shipping on Walmart orders over $35. #retroboombox #sphericalcdplayer #70sdecor
 
-### Pin 2: KBB-228 in Living Room
-**Image:** KBB-228 styled on a side table in 70s living room
+### Pin 2: KBB-288 in Living Room
+**Image:** KBB-288 styled on a side table in 70s living room
 **Link:** https://byron-statics.com/blog/70s-audio-revival.html
-**Description:** Make your living room a conversation starter. The KBB-228 spherical CD boombox is sculpture and sound system in one. Top-loading CD, AM/FM stereo, brass control buttons. Read the full retro audio story on our blog. #70slivingroom #retroaudio #vintageboombox
+**Description:** Make your living room a conversation starter. The KBB-288 spherical CD boombox is sculpture and sound system in one. Top-loading CD, AM/FM stereo, brass control buttons. Read the full retro audio story on our blog. #70slivingroom #retroaudio #vintageboombox
 
 ### Pin 3: KBB-250 Hero
 **Image:** kbb-250-front-hero-shot-powered-on.jpg with "CLASSIC 80s BOOMBOX" overlay
@@ -61,14 +61,14 @@
 ## LIFESTYLE PINS (10)
 
 ### Pin 11: 70s Color Palette
-**Image:** color swatches (burnt orange, mustard, teal, cream) + KBB-228
+**Image:** color swatches (burnt orange, mustard, teal, cream) + KBB-288
 **Link:** https://byron-statics.com/blog/70s-audio-revival.html
 **Description:** The 70s color palette is back in 2026. Burnt orange, mustard yellow, teal, and cream are showing up everywhere — fashion, home decor, even tech products. Here's why. #70spalette #colorpalette #interiordesign
 
 ### Pin 12: Spherical vs Rectangular
-**Image:** KBB-228 vs KBB-250 side-by-side
-**Link:** https://byron-statics.com/blog/kbb-228-vs-kbb-250.html
-**Description:** Spherical or rectangular? Both are 80s/70s boombox forms, but the design language is wildly different. The KBB-228 is a UFO. The KBB-250 is a classic. Which is right for you? #boombox #spheres #retrodesign
+**Image:** KBB-288 vs KBB-250 side-by-side
+**Link:** https://byron-statics.com/blog/kbb-288-vs-kbb-250.html
+**Description:** Spherical or rectangular? Both are 80s/70s boombox forms, but the design language is wildly different. The KBB-288 is a UFO. The KBB-250 is a classic. Which is right for you? #boombox #spheres #retrodesign
 
 ### Pin 13: The Album is Back
 **Image:** vinyl collection + PCD-220 + cassette stack
@@ -76,24 +76,24 @@
 **Description:** The album is back. After 20 years of streaming singles, Gen Z is rediscovering full albums. A CD player doesn't need WiFi, an app, or a notification. Just press play. #albumart #musiccollection #physicalmedia
 
 ### Pin 14: Digital Detox Setup
-**Image:** flat lay of KBB-228 + PCD-220 + book + coffee
+**Image:** flat lay of KBB-288 + PCD-220 + book + coffee
 **Link:** https://byron-statics.com/blog/70s-audio-revival.html
 **Description:** The digital detox essentials. No apps. No WiFi. No notifications. Just beautiful audio gear that does one thing well. The retro audio revolution is your invitation to disconnect. #digitaldetox #offline #simplicity
 
 ### Pin 15: Gift Wrap
 **Image:** all 5 products wrapped as gifts
 **Link:** https://byron-statics.com/blog/gift-guide-retro-audio.html
-**Description:** The 2026 retro audio gift guide. 5 products, all under $30, all available on Walmart. KBB-228 for the design lover. AM66 for the minimalist. PCD-220 for the runner. Find the perfect gift. #giftideas #musiclovers #giftguide
+**Description:** The 2026 retro audio gift guide. 5 products, all under $30, all available on Walmart. KBB-288 for the design lover. AM66 for the minimalist. PCD-220 for the runner. Find the perfect gift. #giftideas #musiclovers #giftguide
 
 ### Pin 16: Cassette vs CD Sales
 **Image:** bar chart showing +82% cassette, +47% CD player
 **Link:** https://byron-statics.com/blog/portable-cd-players-comeback.html
 **Description:** Why are cassette sales up 82% and CD players up 47%? The 2026 retro audio data is wild. Read the full breakdown on our blog. #retrostats #analogrevival #musicindustry
 
-### Pin 17: KBB-228 Comparison
-**Image:** comparison graphic KBB-228 vs KBB-250
-**Link:** https://byron-statics.com/blog/kbb-228-vs-kbb-250.html
-**Description:** KBB-228 vs KBB-250. Spherical UFO vs classic 80s rectangle. Same CD + AM/FM core, different personalities. Side-by-side specs, design, and verdict. #comparison #cdboombox #retroshopping
+### Pin 17: KBB-288 Comparison
+**Image:** comparison graphic KBB-288 vs KBB-250
+**Link:** https://byron-statics.com/blog/kbb-288-vs-kbb-250.html
+**Description:** KBB-288 vs KBB-250. Spherical UFO vs classic 80s rectangle. Same CD + AM/FM core, different personalities. Side-by-side specs, design, and verdict. #comparison #cdboombox #retroshopping
 
 ### Pin 18: Mixtape Revival
 **Image:** KCS-315 + blank cassettes + handwritten playlist
@@ -160,6 +160,6 @@
 **Description:** Beach day, but make it analog. The KBB-250 runs on 6 C-cell batteries — no outlet, no WiFi, no problem. #beachday #summerfun #retroportable
 
 ### Pin 30: Bedroom Aesthetic
-**Image:** bedroom with KBB-228 on side table
-**Link:** https://byron-statics.com/products/kbb-228.html
-**Description:** The aesthetic bedroom. Cream walls, warm wood, a spherical CD boombox on the side table. The KBB-228 makes a statement without trying. #bedroomaesthetic #70sbedroom #retromodern
+**Image:** bedroom with KBB-288 on side table
+**Link:** https://byron-statics.com/products/kbb-288.html
+**Description:** The aesthetic bedroom. Cream walls, warm wood, a spherical CD boombox on the side table. The KBB-288 makes a statement without trying. #bedroomaesthetic #70sbedroom #retromodern

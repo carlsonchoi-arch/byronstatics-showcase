@@ -18,25 +18,25 @@ BASE_URL = "https://byron-statics.com"
 # ============================================================
 
 PRODUCT_CONTENT = {
-    "kbb-228": {
-        "model": "KBB-228",
-        "model_full": "KBB-228 Spherical CD Boombox",
+    "kbb-288": {
+        "model": "KBB-288",
+        "model_full": "KBB-288 Spherical CD Boombox",
         "primary_keyword": "spherical CD boombox",
         "secondary_keywords": [
             "UFO boombox", "round CD player", "retro spherical boombox",
             "spherical boombox Walmart", "vintage UFO CD player"
         ],
-        "intro_paragraph": "The KBB-228 isn't just another retro boombox — it's the only spherical UFO-style CD player on the market. Inspired by 70s space-age design and the iconic Panasonic RX-5050, the KBB-228 puts a modern spin on what boomboxes used to look like, with a perfectly round form factor that makes it as much a sculpture as a sound system. If you've been searching for a CD boombox that actually stands out on a shelf, this is it.",
+        "intro_paragraph": "The KBB-288 isn't just another retro boombox — it's the only spherical UFO-style CD player on the market. Inspired by 70s space-age design and the iconic Panasonic RX-5050, the KBB-288 puts a modern spin on what boomboxes used to look like, with a perfectly round form factor that makes it as much a sculpture as a sound system. If you've been searching for a CD boombox that actually stands out on a shelf, this is it.",
         "use_cases": [
-            ("🛋️ Living Room Centerpiece", "The spherical form factor makes the KBB-228 an instant conversation starter. Place it on a side table or media console and let the UFO shape do the talking — no one will mistake it for a generic speaker."),
+            ("🛋️ Living Room Centerpiece", "The spherical form factor makes the KBB-288 an instant conversation starter. Place it on a side table or media console and let the UFO shape do the talking — no one will mistake it for a generic speaker."),
             ("☕ Kitchen Counter Companion", "AM/FM radio + CD in one compact unit. Listen to morning talk radio while you brew coffee, or pop in a greatest-hits CD for weekend brunch."),
-            ("📚 Study & Focus", "With full AM broadcast band coverage (520–1710 kHz) and a clear central LCD display, the KBB-228 is perfect for dorm rooms, home offices, or study nooks. The 6 tactile buttons are satisfying to press during long listening sessions."),
+            ("📚 Study & Focus", "With full AM broadcast band coverage (520–1710 kHz) and a clear central LCD display, the KBB-288 is perfect for dorm rooms, home offices, or study nooks. The 6 tactile buttons are satisfying to press during long listening sessions."),
             ("🎉 Parties & Gatherings", "Stereo speakers with silver mesh grilles pump out enough volume for a small-to-medium room. Whether it's a family dinner or a friends' hangout, the spherical shape adds instant retro-cool to the vibe."),
             ("🎁 Gift-Ready", "Comes in a retail box (see gallery). The unique form factor makes it a memorable gift for music lovers, design enthusiasts, and anyone who remembers the original 70s boombox era."),
         ],
         "compare": {
-            "title": "KBB-228 vs KBB-250: Which Retro Boombox Is Right for You?",
-            "kbb228_points": [
+            "title": "KBB-288 vs KBB-250: Which Retro Boombox Is Right for You?",
+            "kbb288_points": [
                 "Spherical UFO-style form factor — most distinctive design in the collection",
                 "Compact footprint, great for desks, side tables, and small spaces",
                 "6 tactile brass-feel buttons with a classic CD player layout",
@@ -48,35 +48,35 @@ PRODUCT_CONTENT = {
                 "LED display + dual 1W speakers for fuller room-filling sound",
                 "6 C-cell battery option for true portable use",
             ],
-            "verdict": "Choose the KBB-228 if design and uniqueness matter most to you. Choose the KBB-250 if you want fuller sound and true portability.",
+            "verdict": "Choose the KBB-288 if design and uniqueness matter most to you. Choose the KBB-250 if you want fuller sound and true portability.",
         },
         "faqs": [
             {
-                "q": "Is the KBB-228 a real spherical boombox or just a rectangular one in marketing photos?",
+                "q": "Is the KBB-288 a real spherical boombox or just a rectangular one in marketing photos?",
                 "a": "It's genuinely spherical. The CD compartment sits on top of the unit, accessed via a hinged lid that flips up. The whole chassis is a true round form factor — not a rectangle with rounded corners."
             },
             {
-                "q": "Does the KBB-228 play burned CDs?",
-                "a": "Yes. The KBB-228 supports CD, CD-R, and CD-RW formats, so you can play commercially-pressed CDs as well as burned mixes and home recordings."
+                "q": "Does the KBB-288 play burned CDs?",
+                "a": "Yes. The KBB-288 supports CD, CD-R, and CD-RW formats, so you can play commercially-pressed CDs as well as burned mixes and home recordings."
             },
             {
-                "q": "What kind of power does the KBB-228 use?",
-                "a": "The KBB-228 runs on AC/DC power. Plug it in at home or use battery operation for portable listening (battery type listed in the retail box). The radio works in any environment — no WiFi or app required."
+                "q": "What kind of power does the KBB-288 use?",
+                "a": "The KBB-288 runs on AC/DC power. Plug it in at home or use battery operation for portable listening (battery type listed in the retail box). The radio works in any environment — no WiFi or app required."
             },
             {
                 "q": "Can I connect headphones or external speakers?",
-                "a": "The KBB-228 has a 3.5mm headphone jack for private listening. The internal stereo speakers are designed for room-filling sound, so external speakers aren't needed for most use cases."
+                "a": "The KBB-288 has a 3.5mm headphone jack for private listening. The internal stereo speakers are designed for room-filling sound, so external speakers aren't needed for most use cases."
             },
             {
-                "q": "Is the KBB-228 a Bluetooth boombox?",
-                "a": "No — the KBB-228 is a CD + AM/FM boombox, true to the 70s/80s format. We made it this way deliberately. If you want Bluetooth streaming, our KBB-250 boombox or other modern options may be a better fit. The KBB-228 is for people who still own a CD collection and want a beautiful, distraction-free way to play it."
+                "q": "Is the KBB-288 a Bluetooth boombox?",
+                "a": "No — the KBB-288 is a CD + AM/FM boombox, true to the 70s/80s format. We made it this way deliberately. If you want Bluetooth streaming, our KBB-250 boombox or other modern options may be a better fit. The KBB-288 is for people who still own a CD collection and want a beautiful, distraction-free way to play it."
             },
             {
-                "q": "What does the KBB-228 cost?",
+                "q": "What does the KBB-288 cost?",
                 "a": "Current pricing is available on the Walmart listing linked above. By buying direct from Walmart you get free shipping on orders over $35, 30-day returns, and Walmart's standard customer support."
             },
             {
-                "q": "Does the KBB-228 come with a warranty?",
+                "q": "Does the KBB-288 come with a warranty?",
                 "a": "Yes — all ByronStatics products include a 1-year limited warranty covering manufacturing defects. Contact our support team if you have any issues and we'll make it right."
             },
         ],
@@ -98,8 +98,8 @@ PRODUCT_CONTENT = {
             ("🎁 Gift for Dad, Grandpa, or Anyone 40+", "Instant nostalgia. Pair it with a few classic CDs (Beatles, Eagles, Fleetwood Mac) and you've got a perfect Father's Day, birthday, or holiday gift."),
         ],
         "compare": {
-            "title": "KBB-250 vs KBB-228: Pick Your Boombox Personality",
-            "kbb228_points": [
+            "title": "KBB-250 vs KBB-288: Pick Your Boombox Personality",
+            "kbb288_points": [
                 "Spherical UFO shape — conversation piece",
                 "Compact, desk-friendly footprint",
                 "Single oval LCD display",
@@ -111,7 +111,7 @@ PRODUCT_CONTENT = {
                 "LED display + 6 C-cell battery option",
                 "Best for nostalgia, portability, and room-filling sound",
             ],
-            "verdict": "Pick the KBB-228 if design is your priority. Pick the KBB-250 if sound and portability matter most.",
+            "verdict": "Pick the KBB-288 if design is your priority. Pick the KBB-250 if sound and portability matter most.",
         },
         "faqs": [
             {
@@ -128,7 +128,7 @@ PRODUCT_CONTENT = {
             },
             {
                 "q": "Is the KBB-250 a Bluetooth boombox?",
-                "a": "No — the KBB-250 is a CD + AM/FM boombox. We kept it intentionally simple. If you need wireless streaming, look at the KBB-228's compact alternative or pair the KBB-250 with a Bluetooth-to-3.5mm adapter."
+                "a": "No — the KBB-250 is a CD + AM/FM boombox. We kept it intentionally simple. If you need wireless streaming, look at the KBB-288's compact alternative or pair the KBB-250 with a Bluetooth-to-3.5mm adapter."
             },
             {
                 "q": "What colors does the KBB-250 come in?",
@@ -158,7 +158,7 @@ PRODUCT_CONTENT = {
         ],
         "compare": {
             "title": "KCS-315 vs Modern Digital Recorders: Why Cassettes Still Win",
-            "kbb228_points": [
+            "kbb288_points": [
                 "No app, no firmware, no subscriptions — ever",
                 "Records onto physical tapes you can hold, label, and share",
                 "Battery-powered (2x AA) for 10+ hours of recording",
@@ -221,7 +221,7 @@ PRODUCT_CONTENT = {
         ],
         "compare": {
             "title": "PCD-220 vs Streaming: Why Physical Media Is Making a Comeback",
-            "kbb228_points": [
+            "kbb288_points": [
                 "No monthly subscription, ever",
                 "Full albums, exactly as the artist intended them",
                 "You own the music — no platform can take it away",
@@ -286,7 +286,7 @@ PRODUCT_CONTENT = {
         ],
         "compare": {
             "title": "AM66 vs Smart Speakers: Why Simple Radio Still Wins",
-            "kbb228_points": [
+            "kbb288_points": [
                 "No WiFi required — works anywhere, anytime",
                 "Real rotary dial with tactile feedback",
                 "AM band (520–1710 kHz) for emergency broadcasts and talk radio",
@@ -374,7 +374,7 @@ def build_content_html(slug, content, is_first=False):
           <div class="bg-amber-50 rounded-xl p-6 border border-amber-200">
             <h3 class="font-semibold text-lg mb-3 text-amber-900">✓ {compare["title"].split(":")[0].replace(" vs", "")}</h3>
             <ul class="space-y-2 text-sm text-stone-700">
-              {"".join(f'<li class="flex gap-2"><span class="text-amber-600 font-bold">+</span><span>{p}</span></li>' for p in compare["kbb228_points"])}
+              {"".join(f'<li class="flex gap-2"><span class="text-amber-600 font-bold">+</span><span>{p}</span></li>' for p in compare["kbb288_points"])}
             </ul>
           </div>
           <div class="bg-stone-100 rounded-xl p-6 border border-stone-300">

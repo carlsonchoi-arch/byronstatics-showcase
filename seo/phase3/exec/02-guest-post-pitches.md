@@ -62,7 +62,7 @@ Hi,
 
 Long-time reader. Boing Boing's gadget coverage always finds the
 quirky, character-rich products that mainstream tech press misses.
-I think your readers would love the ByronStatics KBB-228 — a
+I think your readers would love the ByronStatics KBB-288 — a
 spherical UFO-style CD boombox. It's the only one of its kind on
 the market.
 
@@ -140,7 +140,7 @@ was excellent.
 
 I work with ByronStatics, a small audio brand that designs retro
 boomboxes, CD players, and AM/FM radios inspired by 70s/80s form
-factors. Our most recent product, the KBB-228 spherical CD boombox,
+factors. Our most recent product, the KBB-288 spherical CD boombox,
 is shaped like a UFO — and it's the most distinctive audio product
 I've seen in years.
 

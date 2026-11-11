@@ -100,7 +100,7 @@ seo/phase3/
 
 By end of Q3 2026 (12 weeks from today):
 
-- **Top 3 ranking** for: "spherical CD boombox", "KBB-228", "ByronStatics KBB-228"
+- **Top 3 ranking** for: "spherical CD boombox", "KBB-288", "ByronStatics KBB-288"
 - **Top 10 ranking** for: "retro boombox", "portable CD player", "vintage AM/FM radio", "cassette player recorder"
 - **30-50 referring domains** from PR 30+ sites
 - **5K-20K monthly organic clicks**

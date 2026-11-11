@@ -37,7 +37,7 @@
 
 ---
 
-## Script 1: KBB-228 spherical boombox unboxing
+## Script 1: KBB-288 spherical boombox unboxing
 
 **Length:** 58 seconds
 **Hook:** Show the box first
@@ -46,12 +46,12 @@
 ---
 
 **[0-3s] HOOK**
-*(Open on KBB-228 box, hand reaching for it)*
+*(Open on KBB-288 box, hand reaching for it)*
 TEXT ON SCREEN: "The only SPHERICAL CD boombox"
 
 **[3-10s] UNBOX**
 *(Cut to: opening the box, removing product)*
-VOICEOVER: "So this just arrived — the ByronStatics KBB-228. It's a CD boombox. Spherical. Like a UFO."
+VOICEOVER: "So this just arrived — the ByronStatics KBB-288. It's a CD boombox. Spherical. Like a UFO."
 
 **[10-20s] HERO REVEAL**
 *(Cut to: product centered on cream background, slowly rotating)*
@@ -62,16 +62,16 @@ VOICEOVER: "Yep, that's a sphere. Top-loading CD, AM/FM radio, six brass control
 VOICEOVER: "Top-load CD works exactly like the 80s boomboxes your parents had. AM and FM both pull in clearly. Let me find a station..."
 
 **[30-40s] LIFESTYLE**
-*(Cut to: KBB-228 on a side table in a living room, music playing)*
+*(Cut to: KBB-288 on a side table in a living room, music playing)*
 VOICEOVER: "It's not just a speaker — it's a sculpture. Looks like it belongs in a 1975 living room, but it plays your modern CDs."
 
 **[40-50s] PRICE + LINK**
-*(Cut to: KBB-228 next to a price tag of $24.99)*
+*(Cut to: KBB-288 next to a price tag of $24.99)*
 TEXT ON SCREEN: "$24.99 on Walmart"
 VOICEOVER: "Twenty-five bucks. Walmart. Link in bio."
 
 **[50-58s] CTA**
-*(Final shot: KBB-228 hero)*
+*(Final shot: KBB-288 hero)*
 VOICEOVER: "ByronStatics. Stay groovy."
 
 ---
@@ -92,9 +92,9 @@ TEXT ON SCREEN: "5 retro audio products under $30"
 *(Cut to: all 5 products lined up on a table)*
 VOICEOVER: "ByronStatics makes five retro audio products. I've got all of them. Let me show you each one in 10 seconds."
 
-**[15-25s] KBB-228**
-*(Quick cut: KBB-228 in hand, spinning)*
-VOICEOVER: "Number one — the KBB-228 spherical CD boombox. UFO-shaped, top-loading CD, AM/FM. $25."
+**[15-25s] KBB-288**
+*(Quick cut: KBB-288 in hand, spinning)*
+VOICEOVER: "Number one — the KBB-288 spherical CD boombox. UFO-shaped, top-loading CD, AM/FM. $25."
 
 **[25-32s] KBB-250**
 *(Quick cut: KBB-250 powered on)*
@@ -175,15 +175,15 @@ VOICEOVER: "Look at any 70s or 80s boombox. They're sculptures. Furniture. Piece
 VOICEOVER: "70s audio was designed to be SEEN. Big tactile buttons. Real wood grain. Brass accents. LED displays. The form factor was a feature, not an afterthought."
 
 **[22-35s] BYRONSTATICS APPROACH**
-*(Cut to: KBB-228 hero shot)*
-VOICEOVER: "We tried to bring this back. Our KBB-228 is shaped like a UFO. The AM66 has a real rotary dial. The KCS-315 looks like a Walkman from 1986. Design isn't decoration — it's the product."
+*(Cut to: KBB-288 hero shot)*
+VOICEOVER: "We tried to bring this back. Our KBB-288 is shaped like a UFO. The AM66 has a real rotary dial. The KCS-315 looks like a Walkman from 1986. Design isn't decoration — it's the product."
 
 **[35-50s] MODERN COUNTER-EXAMPLES**
-*(Cut to: modern black-rectangle speakers, then back to KBB-228)*
+*(Cut to: modern black-rectangle speakers, then back to KBB-288)*
 VOICEOVER: "Compare that to the average Bluetooth speaker in 2026. It's a black plastic brick. Same with smart speakers, soundbars, earbuds. They've all converged on the same boring form factor."
 
 **[50-60s] CTA**
-*(Final: KBB-228 spinning on white background)*
+*(Final: KBB-288 spinning on white background)*
 VOICEOVER: "70s audio wasn't just better sounding. It was better looking. We're bringing it back. ByronStatics. Link in bio."
 
 ---
@@ -224,7 +224,7 @@ VOICEOVER: "KCS-315 is $21 on Walmart. Make someone a mixtape. They'll never for
 ## YouTube Shorts SEO
 
 ### Title (≤100 chars, includes keyword)
-- "Spherical CD Boombox?! The KBB-228 Unboxing" (54 chars)
+- "Spherical CD Boombox?! The KBB-288 Unboxing" (54 chars)
 - "5 Retro Audio Products Under $30 | ByronStatics Collection" (56 chars)
 - "I Gave Up AirPods for a CD Player for 30 Days" (47 chars)
 - "Why 70s Audio Design Was Better Than Today" (44 chars)
@@ -238,7 +238,7 @@ Always include:
 
 Example:
 ```
-The ByronStatics KBB-228 is the only spherical CD boombox on the market.
+The ByronStatics KBB-288 is the only spherical CD boombox on the market.
 $24.99 on Walmart: https://www.walmart.com/seller/103033976/cp/shopall
 
 #retroboombox #sphericalcdplayer #70sdecor #cdplayer #byronstatics
@@ -366,7 +366,7 @@ Once you have 10-15 Shorts, you can:
 - [ ] Buy tripod + phone holder ($25)
 - [ ] Charge iPhone, clear storage
 - [ ] Set up backdrop near window
-- [ ] Write Script #1 (KBB-228 unboxing)
+- [ ] Write Script #1 (KBB-288 unboxing)
 - [ ] Film Script #1 (2 hours)
 - [ ] Edit in CapCut (1 hour)
 - [ ] Upload to YouTube Shorts

@@ -118,7 +118,7 @@ Once connected, create your first Buffer post:
 1. Click "Compose"
 2. Select channel (e.g., Twitter)
 3. Write the post (use the first tweet from `01-reddit-posts.md` or `05-social-profile-bios.md`)
-4. Upload image (KBB-228 hero)
+4. Upload image (KBB-288 hero)
 5. Click "Schedule" → pick a date/time
 6. Done
 

@@ -36,12 +36,12 @@ BASE = "https://byron-statics.com"
 # showcase (no checkout). PriceSpecification defers to Walmart for current
 # price — no fake numbers, no manual action risk.
 PRODUCTS = {
-    "kbb-228": {
-        "name": "ByronStatics KBB-228 Spherical CD Boombox",
-        "url": f"{BASE}/products/kbb-228.html",
+    "kbb-288": {
+        "name": "ByronStatics KBB-288 Spherical CD Boombox",
+        "url": f"{BASE}/products/kbb-288.html",
         "category": "Boombox",
-        "sku": "KBB-228",
-        "mpn": "BS-KBB228",
+        "sku": "KBB-288",
+        "mpn": "BS-KBB288",
     },
     "kbb-250": {
         "name": "ByronStatics KBB-250 CD Boombox",
@@ -249,7 +249,7 @@ def update_home_org_sameas(html: str) -> str:
                     {"@type": "Country", "name": "United States"},
                 ]
             # address — use brand HQ area if known
-            if "address" not in item and item.get("name") == "Vaughn Marketing Inc.":
+            if "address" not in item and item.get("name") == "Rimming Electronics Ltd.":
                 item["address"] = {
                     "@type": "PostalAddress",
                     "addressCountry": "US",

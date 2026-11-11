@@ -1,0 +1,6 @@
+# KBB-228 -> KBB-288 model correction (2026-11-11).
+# The old slugs are indexed in Google; keep them resolving.
+/products/kbb-228.html   /products/kbb-288.html   301
+/products/kbb-228       /products/kbb-288.html   301
+/blog/kbb-228-vs-kbb-250.html   /blog/kbb-288-vs-kbb-250.html   301
+/assets/images/kbb-228/*        /assets/images/kbb-288/:splat   301

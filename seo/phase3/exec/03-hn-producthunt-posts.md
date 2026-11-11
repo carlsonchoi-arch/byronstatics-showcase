@@ -20,7 +20,7 @@ last year building a small line of retro audio products — 5 SKUs
 total, all on Walmart. I wanted to share a few of the design and
 product decisions we made, and answer any questions.
 
-The interesting one (to me) is the KBB-228 spherical CD boombox.
+The interesting one (to me) is the KBB-288 spherical CD boombox.
 There aren't many spherical audio products in the world — the iconic
 reference is the Panasonic RX-5050 from 1978. We tried to make a
 modern version of that form factor, but with current CD + AM/FM +
@@ -61,7 +61,7 @@ submission form is URL-only:
 ```
 Site: https://byron-statics.com/
 5 retro audio products on Walmart. Most distinctive is the
-KBB-228 spherical CD boombox. Happy to answer questions.
+KBB-288 spherical CD boombox. Happy to answer questions.
 ```
 
 ---
@@ -89,7 +89,7 @@ KBB-228 spherical CD boombox. Happy to answer questions.
 
 ### Common question: "Spherical is gimmicky."
 > Maybe! It's not for everyone. But the people who love it really
-> love it. We have customers who display the KBB-228 like a
+> love it. We have customers who display the KBB-288 like a
 > sculpture in their living room. That's a different relationship
 > with audio gear than "another Bluetooth speaker."
 
@@ -138,7 +138,7 @@ Why retro audio? Two reasons:
    rectangles, minimal buttons, generic plastic. We wanted to
    build products you'd display, not hide.
 
-The flagship is the KBB-228 spherical CD boombox (pictured). It's
+The flagship is the KBB-288 spherical CD boombox (pictured). It's
 shaped like a UFO. The CD compartment flips up from the top. There
 are 6 brass-feel control buttons. It's the only spherical CD
 boombox on the market.

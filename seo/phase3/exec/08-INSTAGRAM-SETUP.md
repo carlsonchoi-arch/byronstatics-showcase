@@ -60,7 +60,7 @@
 ```
 Far out audio 🎶
 Spherical boomboxes · CD players · Cassette recorders · Radios
-📍California | A Vaughn Marketing Inc. brand
+📍California | A Rimming Electronics Ltd. brand
 ```
 
 ### Step C3: Website
@@ -90,7 +90,7 @@ For each post:
 7. Tap "Share"
 
 ### Post 1: All 5 products (single carousel, 5 images)
-**Slides:** One product per slide in order: KBB-228, KBB-250, KCS-315, PCD-220, AM66
+**Slides:** One product per slide in order: KBB-288, KBB-250, KCS-315, PCD-220, AM66
 **Caption:**
 ```
 Meet the ByronStatics collection. 5 retro audio products, all available on Walmart. The only spherical CD boombox on the market, plus a classic 80s boombox, portable cassette player, Discman-style CD player, and vintage AM/FM radio. Link in bio. ✺ #retroaudio #boombox #cdplayer #cassetteplayer #amfmradio
@@ -100,15 +100,15 @@ Meet the ByronStatics collection. 5 retro audio products, all available on Walma
 Which one's your favorite? 👇
 ```
 
-### Post 2: KBB-228 hero
-**Photo:** `/Users/brian/.hermes/work/byronstatics-showcase/assets/images/kbb-228/kbb-228-front-hero.jpg`
+### Post 2: KBB-288 hero
+**Photo:** `/Users/brian/.hermes/work/byronstatics-showcase/assets/images/kbb-288/kbb-288-front-hero.jpg`
 **Caption:**
 ```
 The only spherical CD boombox on the market. UFO-inspired design. Top-loading CD. AM/FM stereo. $24.99 on Walmart. #sphericalboombox #ufodesign #70sstyle
 ```
 
 ### Post 3: 70s color palette
-**Photo:** Need to create this — open Canva, use template "70s color palette" or just use KBB-228 image with color swatches
+**Photo:** Need to create this — open Canva, use template "70s color palette" or just use KBB-288 image with color swatches
 **Caption:**
 ```
 Burnt orange, mustard yellow, teal, cream. The 70s palette is back in 2026. The ByronStatics collection uses all four. #70sdecor #colorpalette #retrostyling
@@ -162,7 +162,7 @@ The 70s living room is back. Warm colors, big audio gear, and a spherical CD boo
 
 After uploading the 9 posts, post a quick Story:
 - Profile → "+" → "Story"
-- Photo: KBB-228 hero
+- Photo: KBB-288 hero
 - Add text: "✺ We just launched. Link in bio."
 - Add link sticker → "byron-statics.com"
 - Post

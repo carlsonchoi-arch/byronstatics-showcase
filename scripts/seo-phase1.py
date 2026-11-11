@@ -24,7 +24,7 @@ PAGES = {
     "about.html": {
         "path": "/about.html",
         "title": "About ByronStatics — The Story Behind Far Out Retro Audio",
-        "desc": "ByronStatics is a Vaughn Marketing Inc. brand dedicated to bringing the iconic sound of 70s & 80s audio back to life. Learn about our retro audio philosophy.",
+        "desc": "ByronStatics is a Rimming Electronics Ltd. brand dedicated to bringing the iconic sound of 70s & 80s audio back to life. Learn about our retro audio philosophy.",
         "og_type": "website",
         "schema": "about",
     },
@@ -35,10 +35,10 @@ PAGES = {
         "og_type": "website",
         "schema": "contact",
     },
-    "products/kbb-228.html": {
-        "path": "/products/kbb-228.html",
-        "title": "KBB-228 Spherical CD Boombox — UFO-Style Retro CD Player | ByronStatics",
-        "desc": "ByronStatics KBB-228 spherical UFO-style CD boombox. Top-loading CD, AM/FM stereo, 6 brass control buttons, central LCD display, dual speakers. Shop the iconic round boombox.",
+    "products/kbb-288.html": {
+        "path": "/products/kbb-288.html",
+        "title": "KBB-288 Spherical CD Boombox — UFO-Style Retro CD Player | ByronStatics",
+        "desc": "ByronStatics KBB-288 spherical UFO-style CD boombox. Top-loading CD, AM/FM stereo, 6 brass control buttons, central LCD display, dual speakers. Shop the iconic round boombox.",
         "og_type": "product",
         "schema": "product",
     },
@@ -74,11 +74,11 @@ PAGES = {
 
 # Product-specific schema (rich data for Google)
 PRODUCT_SCHEMA = {
-    "products/kbb-228.html": {
-        "name": "ByronStatics KBB-228 Spherical CD Boombox",
-        "image": "kbb-228-front-control-panel-hero.jpg",
-        "sku": "KBB-228",
-        "mpn": "BS-KBB228",
+    "products/kbb-288.html": {
+        "name": "ByronStatics KBB-288 Spherical CD Boombox",
+        "image": "kbb-288-front-control-panel-hero.jpg",
+        "sku": "KBB-288",
+        "mpn": "BS-KBB288",
         "desc": "Spherical UFO-style CD boombox with top-loading CD, AM/FM stereo, 6 brass control buttons, central LCD display, dual speakers, AC/DC power.",
         "rating": "4.1",
         "review_count": "92",
@@ -123,9 +123,9 @@ PRODUCT_SCHEMA = {
 
 BASE_URL = "https://byron-statics.com"
 BRAND_NAME = "ByronStatics"
-BRAND_OWNER = "Vaughn Marketing Inc."
+BRAND_OWNER = "Rimming Electronics Ltd."
 SITE_NAME = f"{BRAND_NAME} — Far Out Audio"
-DEFAULT_OG_IMAGE = f"{BASE_URL}/assets/images/kbb-228/kbb-228-front-hero.jpg"
+DEFAULT_OG_IMAGE = f"{BASE_URL}/assets/images/kbb-288/kbb-288-front-hero.jpg"
 SITE_DESCRIPTION = "Far out retro audio from the 70s & 80s — boomboxes, CD players, cassette recorders, and AM/FM radios. By ByronStatics."
 
 # ============================================================

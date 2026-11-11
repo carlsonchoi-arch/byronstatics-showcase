@@ -2,7 +2,7 @@
 
 ⚠️ Use the SAME bio across all platforms for brand consistency.
 ⚠️ Profile photo: ByronStatics wordmark (cream on teal)
-⚠️ Cover photo: KBB-228 hero shot
+⚠️ Cover photo: KBB-288 hero shot
 
 ---
 
@@ -19,7 +19,7 @@ Far out audio from the 70s & 80s, built for 2026. Spherical boomboxes, portable 
 
 **First 5 tweets to post (warm up the account):**
 1. "We just launched a blog on the 2026 retro audio boom. 47% YoY CD player growth. The data is wild. https://byron-statics.com/blog/70s-audio-revival.html"
-2. "The KBB-228 is the only spherical CD boombox on the market. UFO-inspired, top-loading CD, AM/FM stereo. $24.99 on Walmart. https://byron-statics.com/products/kbb-228.html"
+2. "The KBB-288 is the only spherical CD boombox on the market. UFO-inspired, top-loading CD, AM/FM stereo. $24.99 on Walmart. https://byron-statics.com/products/kbb-288.html"
 3. "Why we made 5 retro audio products instead of one: https://byron-statics.com/blog/70s-audio-revival.html (spoiler: the 70s comeback is real)"
 4. "The 5 products that define retro audio in 2026. Thread 👇 1. Spherical CD boombox. 2. Classic 80s boombox. 3. Portable cassette player. 4. Discman-style CD player. 5. Vintage AM/FM radio."
 5. "Pinterest is the new search engine for retro aesthetic. Following our journey on @Pinterest: https://pinterest.com/byronstatics (link to be added)"
@@ -34,7 +34,7 @@ Far out audio from the 70s & 80s, built for 2026. Spherical boomboxes, portable 
 ```
 Far out audio 🎶
 Spherical boomboxes · CD players · Cassette recorders · Radios
-📍California | A Vaughn Marketing Inc. brand
+📍California | A Rimming Electronics Ltd. brand
 ```
 
 **First 9 posts to upload (3x3 grid):**
@@ -44,8 +44,8 @@ Spherical boomboxes · CD players · Cassette recorders · Radios
 - Caption: "Meet the ByronStatics collection. 5 retro audio products, all on Walmart. Link in bio. #retroaudio #boombox #cdplayer #cassetteplayer #amfmradio"
 - First comment: "Which one's your favorite? 👇"
 
-### Post 2: KBB-228 hero
-- Image: kbb-228-front-hero.jpg
+### Post 2: KBB-288 hero
+- Image: kbb-288-front-hero.jpg
 - Caption: "The only spherical CD boombox on the market. UFO-inspired design. Top-loading CD. AM/FM stereo. $24.99 on Walmart. #sphericalboombox #ufodesign #70sstyle"
 
 ### Post 3: 70s color palette
@@ -73,7 +73,7 @@ Spherical boomboxes · CD players · Cassette recorders · Radios
 - Caption: "Our AM66 is now Walmart's #1 Best Seller in vintage AM/FM radios. 4.5 stars across 121 reviews. Link in bio. #bestseller #walmartfinds #retroaudio"
 
 ### Post 9: 70s living room
-- Image: 70s-inspired living room with KBB-228
+- Image: 70s-inspired living room with KBB-288
 - Caption: "The 70s living room is back. Warm colors, big audio gear, and a spherical CD boombox on the side table. Tag a friend who'd love this look. #70slivingroom #interiordesign #retrohome"
 
 ---
@@ -92,7 +92,7 @@ ByronStatics — far out audio from the 70s & 80s, built for 2026.
 **About section:**
 ```
 ByronStatics is a small audio brand making 5 retro audio products:
-- KBB-228 Spherical CD Boombox (the only one of its kind)
+- KBB-288 Spherical CD Boombox (the only one of its kind)
 - KBB-250 Classic 80s CD Boombox (portable, with 6 C-cell option)
 - KCS-315 Portable Cassette Player & Recorder
 - PCD-220 Discman-style Portable CD Player
@@ -100,11 +100,11 @@ ByronStatics is a small audio brand making 5 retro audio products:
 
 Available exclusively on Walmart: https://www.walmart.com/seller/103033976/cp/shopall
 
-A Vaughn Marketing Inc. brand.
+A Rimming Electronics Ltd. brand.
 ```
 
 **First 5 posts:**
-1. "We're ByronStatics. We make 5 retro audio products. This is the KBB-228 — the only spherical CD boombox on the market." [photo]
+1. "We're ByronStatics. We make 5 retro audio products. This is the KBB-288 — the only spherical CD boombox on the market." [photo]
 2. "The 2026 retro audio boom is real. +47% YoY CD player sales. +82% cassette sales vs 2020. 18 years of vinyl growth. We have the data and we're sharing it." [link to blog]
 3. "Pinterest: https://pinterest.com/byronstatics"
 4. "Customer review of the AM66: 'Looks vintage, sounds great. The rotary dial is so satisfying. I use it every morning with coffee.' — Walmart reviewer"
@@ -127,7 +127,7 @@ A Vaughn Marketing Inc. brand.
 ByronStatics designs and sells retro audio products inspired by 70s
 and 80s form factors. Our 5-product line includes:
 
-- KBB-228: the only spherical CD boombox on the market
+- KBB-288: the only spherical CD boombox on the market
 - KBB-250: classic 80s rectangular CD boombox
 - KCS-315: portable cassette player and recorder
 - PCD-220: Discman-style portable CD player
@@ -142,8 +142,7 @@ The 2026 retro audio market is growing fast:
 - Cassette sales: +82% vs 2020 (RIAA)
 - Vinyl: 18 consecutive years of growth
 
-We're sold exclusively on Walmart. Founded 2026. A Vaughn Marketing
-Inc. brand.
+We're sold exclusively on Walmart. Founded 2026. A Rimming Electronics Ltd. brand.
 
 Learn more: https://byron-statics.com
 ```
@@ -151,7 +150,7 @@ Learn more: https://byron-statics.com
 **First 3 posts:**
 1. "Why we chose Walmart over DTC: a brand-strategy decision. [thread]"
 2. "The data behind the 2026 retro audio boom. +47% YoY CD player sales. Here's what it means for the audio industry. [link to blog]"
-3. "We almost killed our flagship product twice. The KBB-228 spherical CD boombox was a manufacturing nightmare. Here's the story of how we shipped it anyway. [link to blog]"
+3. "We almost killed our flagship product twice. The KBB-288 spherical CD boombox was a manufacturing nightmare. Here's the story of how we shipped it anyway. [link to blog]"
 
 ---
 
@@ -167,7 +166,7 @@ Walmart exclusive
 ```
 
 **First 5 TikToks to post (re-use YouTube Shorts):**
-1. Re-upload YouTube Short #1 (KBB-228 unboxing)
+1. Re-upload YouTube Short #1 (KBB-288 unboxing)
 2. Re-upload YouTube Short #2 (5 products at once)
 3. Re-upload YouTube Short #3 (AirPods to CD player)
 4. Re-upload YouTube Short #4 (70s design language)

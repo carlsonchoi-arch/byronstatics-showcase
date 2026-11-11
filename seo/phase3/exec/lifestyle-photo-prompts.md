@@ -218,13 +218,13 @@ CRITICAL: The product must be the exact product shown in the reference image, na
 
 ---
 
-### 🎯 KBB-228 (Design icon, 4 張)
+### 🎯 KBB-288 (Design icon, 4 張)
 
-**17. KBB-228 + cozy bedroom morning**
-- **Image:** `assets/images/kbb-228/kbb-228-front-hero.jpg`
+**17. KBB-288 + cozy bedroom morning**
+- **Image:** `assets/images/kbb-288/kbb-288-front-hero.jpg`
 - **Prompt:**
 ```
-Product: ByronStatics KBB-228 spherical UFO boombox (design icon)
+Product: ByronStatics KBB-288 spherical UFO boombox (design icon)
 Key visual features: spherical/UFO shape, gray/cream color, top-loading CD lid, built-in speakers, distinctive round form
 
 Place the product on a worn wooden bedside table in a cozy 70s-inspired bedroom. Half-drunk cup of coffee, a small potted plant, vintage alarm clock nearby. Soft golden morning sunlight streams through sheer curtains. The product is clearly visible and centered, with proper contact on the table surface. Warm color grading, photorealistic lifestyle photography, 4k, no floating
@@ -232,11 +232,11 @@ Place the product on a worn wooden bedside table in a cozy 70s-inspired bedroom.
 CRITICAL: The product must be the exact product shown in the reference image, naturally placed with proper contact (NOT floating), clearly visible, focal point, in sharp focus.
 ```
 
-**18. KBB-228 + road trip car**
-- **Image:** `assets/images/kbb-228/kbb-228-front-control-panel-hero.jpg`
+**18. KBB-288 + road trip car**
+- **Image:** `assets/images/kbb-288/kbb-288-front-control-panel-hero.jpg`
 - **Prompt:**
 ```
-Product: ByronStatics KBB-228 spherical UFO boombox (top control panel view)
+Product: ByronStatics KBB-288 spherical UFO boombox (top control panel view)
 Key visual features: spherical/UFO shape, top control panel with buttons and disc compartment
 
 Place the product on a vintage car dashboard during a road trip. Open road and green hills visible through the windshield, warm afternoon light. The product sits firmly on the dashboard, with proper contact. Road trip adventure vibe, photorealistic, 4k, no floating, no clipping
@@ -244,11 +244,11 @@ Place the product on a vintage car dashboard during a road trip. Open road and g
 CRITICAL: The product must be the exact product shown in the reference image, naturally placed with proper contact (NOT floating), clearly visible, focal point, in sharp focus.
 ```
 
-**19. KBB-228 + picnic outdoor**
-- **Image:** `assets/images/kbb-228/kbb-228-front-hero.jpg`
+**19. KBB-288 + picnic outdoor**
+- **Image:** `assets/images/kbb-288/kbb-288-front-hero.jpg`
 - **Prompt:**
 ```
-Product: ByronStatics KBB-228 spherical UFO boombox (design icon)
+Product: ByronStatics KBB-288 spherical UFO boombox (design icon)
 Key visual features: spherical/UFO shape, gray/cream color, distinctive round form
 
 Place the product on a checkered picnic blanket in a sunny park. Surrounded by a wicker basket, fresh fruit, sunglasses. Late afternoon golden hour light, soft bokeh background with trees. The product is naturally placed, clearly visible, with proper contact on the blanket. Lifestyle photography, warm tones, 4k, no floating
@@ -256,11 +256,11 @@ Place the product on a checkered picnic blanket in a sunny park. Surrounded by a
 CRITICAL: The product must be the exact product shown in the reference image, naturally placed with proper contact (NOT floating), clearly visible, focal point, in sharp focus.
 ```
 
-**20. KBB-228 + studio aesthetic shelf**
-- **Image:** `assets/images/kbb-228/kbb-228-front-control-panel-hero.jpg`
+**20. KBB-288 + studio aesthetic shelf**
+- **Image:** `assets/images/kbb-288/kbb-288-front-control-panel-hero.jpg`
 - **Prompt:**
 ```
-Product: ByronStatics KBB-228 spherical UFO boombox (design icon, top view)
+Product: ByronStatics KBB-288 spherical UFO boombox (design icon, top view)
 Key visual features: spherical/UFO shape, gray/cream color, distinctive round form
 
 Place the product on a clean minimalist shelf in a modern apartment with retro touches. Surrounded by a small potted succulent, a stack of vinyl records, a coffee table book on design, and a vintage clock. Soft natural light from a nearby window, shallow depth of field. The product is the focal point, clearly visible and properly placed. Editorial lifestyle photography, 4k, no floating

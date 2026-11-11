@@ -106,11 +106,10 @@ For each directory:
 ### Standard description (use everywhere):
 
 > ByronStatics designs retro audio products inspired by 70s and 80s
-> form factors. Our 5-product line includes the KBB-228 spherical CD
+> form factors. Our 5-product line includes the KBB-288 spherical CD
 > boombox (the only one of its kind), KBB-250 classic 80s boombox,
 > KCS-315 portable cassette player, PCD-220 portable CD player, and
-> AM66 vintage AM/FM radio. Available on Walmart. A Vaughn Marketing
-> Inc. brand.
+> AM66 vintage AM/FM radio. Available on Walmart. A Rimming Electronics Ltd. brand.
 
 ### Standard categories (use on retail dirs):
 

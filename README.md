@@ -6,7 +6,7 @@ A static product showcase site for ByronStatics retro audio products, deployed t
 
 | Model | Type | Colors |
 |-------|------|--------|
-| **KBB-228** | Spherical CD Boombox (UFO-style) | Black, Silver, Wood |
+| **KBB-288** | Spherical CD Boombox (UFO-style) | Black, Silver, Wood |
 | **KBB-250** | Top-loading CD Boombox (Compact) | Black |
 | **KCS-315** | Portable Cassette Player + AM/FM Recorder | Black, Teal, Pink |
 | **PCD-220** | Portable CD Player (Discman-style) | Pink, Teal, Clear |
@@ -27,19 +27,19 @@ byronstatics-showcase/
 ├── about.html              # Brand story
 ├── contact.html            # Contact info
 ├── products/
-│   ├── kbb-228.html
+│   ├── kbb-288.html
 │   ├── kbb-250.html
 │   ├── kcs-315.html
 │   ├── pcd-220.html
 │   └── am66.html
 ├── assets/
 │   ├── images/
-│   │   ├── kbb-228/
+│   │   ├── kbb-288/
 │   │   ├── kbb-250/
 │   │   ├── kcs-315/
 │   │   ├── pcd-220/
 │   │   ├── am66/
-│   │   └── walmart_kbb-228_black.jpg
+│   │   └── walmart_kbb-288_black.jpg
 │   ├── css/
 │   └── js/
 ├── CNAME                   # Custom domain (byron-statics.com)

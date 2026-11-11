@@ -66,7 +66,7 @@ Click "Create page" ✅
 ByronStatics designs and sells retro audio products inspired by 70s
 and 80s form factors. Our 5-product line includes:
 
-- KBB-228: the only spherical CD boombox on the market
+- KBB-288: the only spherical CD boombox on the market
 - KBB-250: classic 80s rectangular CD boombox
 - KCS-315: portable cassette player and recorder
 - PCD-220: Discman-style portable CD player
@@ -81,8 +81,7 @@ The 2026 retro audio market is growing fast:
 - Cassette sales: +82% vs 2020 (RIAA)
 - Vinyl: 18 consecutive years of growth
 
-We're sold exclusively on Walmart. Founded 2026. A Vaughn Marketing
-Inc. brand.
+We're sold exclusively on Walmart. Founded 2026. A Rimming Electronics Ltd. brand.
 
 Learn more: https://byron-statics.com
 ```
@@ -93,8 +92,8 @@ Learn more: https://byron-statics.com
 
 ### Step B3: Cover image
 - Cover photo size: 1128 × 191 px
-- Image: `/Users/brian/.hermes/work/byronstatics-showcase/assets/images/kbb-228/kbb-228-front-hero.jpg` (cropped)
-- Or use a Canva template with KBB-228 + "Far out audio" text
+- Image: `/Users/brian/.hermes/work/byronstatics-showcase/assets/images/kbb-288/kbb-288-front-hero.jpg` (cropped)
+- Or use a Canva template with KBB-288 + "Far out audio" text
 
 ---
 
@@ -160,12 +159,12 @@ overload.
 Full analysis: https://byron-statics.com/blog/70s-audio-revival.html
 ```
 
-### Post 3: Product design story (KBB-228)
+### Post 3: Product design story (KBB-288)
 **Copy:**
 ```
 We almost killed our flagship product twice.
 
-The KBB-228 is the only spherical CD boombox on the market. It's
+The KBB-288 is the only spherical CD boombox on the market. It's
 shaped like a UFO. The CD compartment flips up from the top. There
 are 6 brass-feel control buttons. It's the icon of our lineup.
 
@@ -182,8 +181,8 @@ manufacturing cost.
 
 Lesson: distinctive design isn't a luxury. It can be a moat.
 
-The KBB-228 ships today. $24.99 on Walmart.
-https://byron-statics.com/products/kbb-228.html
+The KBB-288 ships today. $24.99 on Walmart.
+https://byron-statics.com/products/kbb-288.html
 ```
 
 ---

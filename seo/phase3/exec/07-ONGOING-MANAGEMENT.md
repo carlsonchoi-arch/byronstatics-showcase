@@ -62,7 +62,7 @@ Use a Google Sheet or Notion. Brian fills it 1 week ahead, posts go out automati
 
 | Week | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
-| **W1** | KBB-228 feature | Industry stat | Customer review | Behind-scenes | AM66 lifestyle | Pinterest batch | Analytics review |
+| **W1** | KBB-288 feature | Industry stat | Customer review | Behind-scenes | AM66 lifestyle | Pinterest batch | Analytics review |
 | **W2** | KBB-250 feature | Mixtape culture | Comparison (228 vs 250) | Product demo | Design deep-dive | — | Analytics + schedule W3 |
 | **W3** | PCD-220 feature | Album-as-art | How-to | Customer review | KCS-315 lifestyle | — | Analytics + schedule W4 |
 | **W4** | AM66 feature | 70s design | Gift guide teaser | YouTube Short drop | Community question | — | Monthly report |
@@ -76,7 +76,7 @@ Content is rotated so no two weeks look the same. Each product gets featured 1-2
 ### Type 1: Product features (40% of content)
 - 1 hero shot + 50-100 word caption
 - Always link to product page or Walmart
-- Example: "The KBB-228 is the only spherical CD boombox on the market. $24.99 on Walmart. #retroboombox"
+- Example: "The KBB-288 is the only spherical CD boombox on the market. $24.99 on Walmart. #retroboombox"
 
 ### Type 2: Education / industry stats (20%)
 - Share the +47% YoY CD growth stat
@@ -257,7 +257,7 @@ Brian generates this as a one-pager. Includes:
 
 ### Words we use
 - "far out" "groovy" "tubular" "stay golden" (occasional, on-brand)
-- "spherical" "UFO-style" (KBB-228 only)
+- "spherical" "UFO-style" (KBB-288 only)
 - "Walkman-style" (KCS-315 only)
 - "Discman-style" (PCD-220 only)
 - "rotary dial" "vintage" (AM66)
@@ -271,12 +271,12 @@ Brian generates this as a one-pager. Includes:
 ### Emojis we use
 - 🎶 🎵 ☼ ✺ ★ (retro vibes)
 - 👍 ✅ 🔗 (utility)
-- 🛸 💿 📻 📟 (KBB-228 / CD / radio references)
+- 🛸 💿 📻 📟 (KBB-288 / CD / radio references)
 - Avoid: 🙄 😂 💀 (too Gen Z slang for our brand)
 
 ### Tone examples
 
-✅ **Good:** "The KBB-228 is the only spherical CD boombox on the market. UFO-inspired design meets modern CD + AM/FM sound. $24.99 on Walmart. ✺"
+✅ **Good:** "The KBB-288 is the only spherical CD boombox on the market. UFO-inspired design meets modern CD + AM/FM sound. $24.99 on Walmart. ✺"
 
 ❌ **Bad:** "OMG guys look at this cool retro boombox!! It's only $25 😱 Link in bio 💕"
 
@@ -377,9 +377,9 @@ If you've been affected, please [specific step]. Thank you for the feedback."
 | Day | Twitter | Instagram | Facebook | LinkedIn | TikTok | YouTube | Pinterest |
 |---|---|---|---|---|---|---|---|
 | 1 | Welcome post | First product grid | Page intro | Company intro | "Meet ByronStatics" | Channel trailer | Pin 1-5 |
-| 2 | Industry stat | KBB-228 hero | KBB-228 share | Retro audio market post | Re-upload Short #1 | Short #1 | Pin 6-10 |
+| 2 | Industry stat | KBB-288 hero | KBB-288 share | Retro audio market post | Re-upload Short #1 | Short #1 | Pin 6-10 |
 | 3 | Behind scenes | Lifestyle | Customer review | Behind scenes | — | — | Pin 11-15 |
-| 4 | KBB-228 feature | KBB-250 hero | KBB-250 share | Founder note | Re-upload Short #2 | Short #2 | Pin 16-20 |
+| 4 | KBB-288 feature | KBB-250 hero | KBB-250 share | Founder note | Re-upload Short #2 | Short #2 | Pin 16-20 |
 | 5 | Customer review | AM66 lifestyle | AM66 share | Industry analysis | — | — | Pin 21-25 |
 | 6 | — | — | — | — | — | — | Pin 26-30 |
 | 7 | Review week | Review week | Review week | — | — | — | — |
@@ -424,7 +424,7 @@ If Brian (Hermes) ever needs to hand this off, the new person needs:
 - [ ] Access to Buffer (or chosen scheduler)
 - [ ] Access to 1Password (or chosen password manager)
 - [ ] Access to all 6 social accounts
-- [ ] Brand asset library (logo, product photos, KBB-228 hero)
+- [ ] Brand asset library (logo, product photos, KBB-288 hero)
 - [ ] Walmart seller page URL
 - [ ] Contact for Carlson + Kelly (escalation)
 - [ ] 1-hour walkthrough with current owner

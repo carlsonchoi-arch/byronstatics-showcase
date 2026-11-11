@@ -37,7 +37,7 @@
    - Personalize first sentence per site
 9. **Film YouTube Short #1** (2 hr)
    - Use script from `04-youtube-shorts.md` in main phase3 folder
-   - KBB-228 unboxing
+   - KBB-288 unboxing
 10. **Submit to 10 more directories** (1 hr)
 
 ---

@@ -16,10 +16,10 @@
 **Body:**
 
 Been on the hunt for a spherical/UFO-style CD boombox for a while and finally
-got my hands on a ByronStatics KBB-228. Top-loading CD, AM/FM stereo, brass
+got my hands on a ByronStatics KBB-288. Top-loading CD, AM/FM stereo, brass
 control buttons, central LCD.
 
-[photo of KBB-228 from hero gallery]
+[photo of KBB-288 from hero gallery]
 [photo with CD lid open]
 [photo of control panel close-up]
 
@@ -31,7 +31,7 @@ A few questions for the group:
 1. Anyone else have one of these? Curious about long-term reliability.
 2. Are there other spherical/UFO boomboxes I should know about? Looking
    for inspiration for the next addition to my collection.
-3. The brand (Vaughn Marketing) seems pretty new. Has anyone had
+3. The brand (Rimming Electronics) seems pretty new. Has anyone had
    experience with their customer support or warranty process?
 
 Happy to answer any questions about it.
@@ -113,7 +113,7 @@ century.
 I work on a retro audio brand and our design team is obsessed with
 these colors. Here's how we use them in 2026:
 
-[photo: KBB-228 in teal/cream]
+[photo: KBB-288 in teal/cream]
 [photo: AM66 vintage AM/FM radio in cream with brown strap]
 [photo: lifestyle shot of these products in a 70s-inspired living room]
 

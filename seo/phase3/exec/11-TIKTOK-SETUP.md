@@ -83,7 +83,7 @@ Walmart exclusive
 **Option A: Use existing product photos + text overlay (fastest)**
 1. Open Canva app
 2. Use "TikTok Video" template
-3. Add a product photo (KBB-228, AM66, etc.)
+3. Add a product photo (KBB-288, AM66, etc.)
 4. Add text overlay
 5. Export as MP4
 6. Upload to TikTok
@@ -97,7 +97,7 @@ Walmart exclusive
    - Lifestyle shot (10 sec) — product in living room
    - End with logo + "Link in bio" (5 sec)
 
-### Video 1: KBB-228 unboxing (60 sec)
+### Video 1: KBB-288 unboxing (60 sec)
 **Caption:**
 ```
 The only spherical CD boombox on the market. UFO-inspired. Top-loading CD. AM/FM stereo. $24.99 on Walmart. #retroboombox #sphericalcdplayer #70sdecor
